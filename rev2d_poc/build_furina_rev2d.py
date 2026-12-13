@@ -2298,11 +2298,11 @@ def main():
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
     tex_meta = export_textures()
     model = build_model(tex_meta)
-    MODEL_PATH.write_text(json.dumps(model, indent=2), encoding="utf-8")
+    MODEL_PATH.write_text(json.dumps(model, indent=2), encoding="utf-8", newline="\n")
     print(f"Wrote base model: {MODEL_PATH} ({MODEL_PATH.stat().st_size:,} bytes)")
 
     ops = build_ops() + fx_ops(tex_meta)
-    OPS_PATH.write_text(json.dumps(ops, indent=2), encoding="utf-8")
+    OPS_PATH.write_text(json.dumps(ops, indent=2), encoding="utf-8", newline="\n")
 
     res = subprocess.run(
         ["node", str(REV2D_BIN), "ops", str(MODEL_PATH), str(OPS_PATH)],

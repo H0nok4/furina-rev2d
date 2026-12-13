@@ -366,8 +366,8 @@ def assemble():
                 spec['parent'] = parent
             specs.append(spec)
         (OUT / (layer+'_strands.json')).write_text(json.dumps(dict(layer=layer,
-            source='tools_split/hair_v14.py',strands=specs), indent=2),encoding='utf-8')
-    (OUT/'split.json').write_text(json.dumps(notes,indent=2),encoding='utf-8')
+            source='tools_split/hair_v14.py',strands=specs), indent=2),encoding='utf-8',newline='\n')
+    (OUT/'split.json').write_text(json.dumps(notes,indent=2),encoding='utf-8',newline='\n')
     print('Original hair samples:', (guide != '').sum(), 'exact;', sum(n['underlap'] for n in notes.values()), 'underpaint samples')
     print('Wrote',OUT)
 
