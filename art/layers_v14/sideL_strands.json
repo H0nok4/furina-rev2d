@@ -1,0 +1,89 @@
+{
+  "layer": "sideL",
+  "source": "tools_split/hair_v14.py",
+  "strands": [
+    {
+      "id": "l_main",
+      "name": "l_main",
+      "root": [
+        344,
+        192
+      ],
+      "gain": 0.53,
+      "tip": [
+        281,
+        269
+      ]
+    },
+    {
+      "id": "l_flick",
+      "name": "l_flick",
+      "root": [
+        304,
+        209
+      ],
+      "gain": 1.0,
+      "tip": [
+        270,
+        229
+      ],
+      "parent": "l_main"
+    },
+    {
+      "id": "l_lowM",
+      "name": "l_lowM",
+      "root": [
+        315,
+        274
+      ],
+      "gain": 0.77,
+      "tip": [
+        302,
+        321
+      ],
+      "parent": "l_main"
+    },
+    {
+      "id": "l_lowOut",
+      "name": "l_lowOut",
+      "root": [
+        281,
+        283
+      ],
+      "gain": 0.82,
+      "tip": [
+        281,
+        328
+      ],
+      "parent": "l_main"
+    },
+    {
+      "id": "l_side",
+      "name": "l_side",
+      "root": [
+        274,
+        265
+      ],
+      "gain": 0.87,
+      "tip": [
+        256,
+        255
+      ],
+      "parent": "l_main"
+    },
+    {
+      "id": "l_lowIn",
+      "name": "l_lowIn",
+      "root": [
+        314,
+        282
+      ],
+      "gain": 0.62,
+      "tip": [
+        325,
+        333
+      ],
+      "parent": "l_main"
+    }
+  ]
+}

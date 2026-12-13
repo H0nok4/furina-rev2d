@@ -1,0 +1,6 @@
+# Offline source-layer reconstruction and layered PSD export (Python 3.12)
+numpy==2.4.4
+opencv-python-headless==4.13.0.92
+Pillow==12.2.0
+psd-tools[composite]==1.28.0
+scipy==1.18.1

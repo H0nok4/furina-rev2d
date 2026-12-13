@@ -1,0 +1,295 @@
+:root {
+  --bg-top: #10192d;
+  --bg-mid: #192642;
+  --bg-bot: #0b1120;
+  --glass: rgba(13, 21, 39, 0.72);
+  --glass-border: rgba(146, 189, 255, 0.22);
+  --gold: #e7c578;
+  --sapphire: #4ea5ff;
+  --text: #f0f5ff;
+  --muted: #93a7cb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 34%, #243863 0%, var(--bg-mid) 36%, var(--bg-bot) 100%);
+  color: var(--text);
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  user-select: none;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Painted stage behind the (transparent) model canvas: dimmed and softly out of focus so the
+   character reads first; main.ts drifts it slightly with the camera and head for parallax. */
+#backdrop {
+  position: fixed;
+  inset: -6%;
+  background: url('/model/stage/backdrop.jpg') center 46% / cover no-repeat;
+  filter: blur(2.2px) brightness(0.74) saturate(0.92);
+  transform-origin: 50% 50%;
+  will-change: transform;
+}
+
+#backdrop-shade {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 60% 70% at 50% 42%, rgba(10, 16, 32, 0) 0%, rgba(8, 12, 26, 0.35) 70%, rgba(6, 9, 20, 0.7) 100%),
+    linear-gradient(to bottom, rgba(6, 10, 22, 0) 55%, rgba(6, 10, 22, 0.55) 100%);
+}
+
+.hud-top {
+  position: fixed;
+  top: 18px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.hud-top > * {
+  pointer-events: auto;
+}
+
+.seg {
+  display: inline-flex;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 999px;
+  padding: 4px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+}
+
+.seg button {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.seg button.active {
+  background: linear-gradient(135deg, #2d7dff, #57b6ff);
+  color: #fff;
+  box-shadow: 0 2px 12px rgba(78, 165, 255, 0.45);
+}
+
+.hud-tools {
+  display: flex;
+  gap: 8px;
+}
+
+.chip {
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  backdrop-filter: blur(14px);
+  transition: all 0.18s ease;
+}
+
+.chip:disabled {
+  cursor: help;
+  opacity: .85;
+}
+
+.chip:hover:not(:disabled) {
+  color: var(--text);
+  border-color: rgba(146, 189, 255, 0.48);
+}
+
+.chip.active {
+  color: #fff;
+  border-color: rgba(96, 179, 255, 0.72);
+  background: rgba(45, 114, 218, 0.42);
+}
+
+.chip.accent {
+  color: var(--gold);
+  border-color: rgba(231, 197, 120, 0.45);
+}
+
+.chip.accent:hover {
+  background: rgba(231, 197, 120, 0.18);
+}
+
+.state-rail {
+  /* between the top chips and the dialogue dock; a second column grows to the left when short */
+  position: fixed;
+  right: 22px;
+  top: 84px;
+  bottom: 176px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap-reverse;
+  align-content: flex-start;
+  justify-content: center;
+  gap: 8px;
+  z-index: 10;
+}
+
+.state-btn {
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 16px;
+  min-width: 88px;
+  border-radius: 14px;
+  cursor: pointer;
+  backdrop-filter: blur(14px);
+  text-align: center;
+  transition: transform 0.14s ease, border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+}
+
+.state-btn:hover {
+  transform: translateX(-3px);
+  border-color: rgba(146, 189, 255, 0.55);
+}
+
+.state-btn.active {
+  background: linear-gradient(135deg, rgba(45, 125, 255, 0.85), rgba(77, 179, 255, 0.78));
+  border-color: rgba(231, 197, 120, 0.85);
+  box-shadow: 0 6px 22px rgba(45, 125, 255, 0.42);
+}
+
+.dialogue-dock {
+  position: fixed;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  width: min(680px, calc(100vw - 40px));
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 10;
+}
+
+.dialogue-card {
+  background: linear-gradient(180deg, rgba(16, 26, 48, 0.82), rgba(10, 17, 34, 0.90));
+  border: 1px solid rgba(231, 197, 120, 0.34);
+  border-radius: 18px;
+  padding: 14px 18px 16px;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+}
+
+.dialogue-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.speaker {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+}
+
+.state-pill {
+  font-size: 11px;
+  font-weight: 600;
+  color: #b7d7ff;
+  background: rgba(78, 165, 255, 0.18);
+  border: 1px solid rgba(78, 165, 255, 0.34);
+  border-radius: 999px;
+  padding: 2px 10px;
+}
+
+.dialogue-text {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--text);
+  min-height: 24px;
+  user-select: text;
+}
+
+/* translation under a Japanese line */
+.dialogue-sub {
+  margin-top: 4px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+  user-select: text;
+}
+
+.hud-tools .seg {
+  padding: 3px;
+  box-shadow: none;
+}
+
+.hud-tools .seg button {
+  padding: 5px 12px;
+}
+
+.composer {
+  display: flex;
+  gap: 8px;
+}
+
+.composer input {
+  flex: 1;
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  color: var(--text);
+  font-size: 14px;
+  padding: 11px 16px;
+  border-radius: 14px;
+  outline: none;
+  backdrop-filter: blur(14px);
+}
+
+.composer input:focus {
+  border-color: rgba(96, 179, 255, 0.72);
+}
+
+.composer button {
+  border: none;
+  background: linear-gradient(135deg, #2d7dff, #4fb2ff);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 0 22px;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 4px 18px rgba(45, 125, 255, 0.38);
+  transition: transform 0.12s ease;
+}
+
+.composer button:active {
+  transform: scale(0.97);
+}

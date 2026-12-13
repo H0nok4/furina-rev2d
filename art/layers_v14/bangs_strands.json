@@ -1,0 +1,55 @@
+{
+  "layer": "bangs",
+  "source": "tools_split/hair_v14.py",
+  "strands": [
+    {
+      "id": "b_root",
+      "name": "b_root",
+      "root": [
+        378,
+        166
+      ],
+      "gain": 0,
+      "still": true
+    },
+    {
+      "id": "b_sweepR",
+      "name": "b_sweepR",
+      "root": [
+        373,
+        192
+      ],
+      "gain": 0.61,
+      "tip": [
+        480,
+        240
+      ]
+    },
+    {
+      "id": "b_mid",
+      "name": "b_mid",
+      "root": [
+        357,
+        192
+      ],
+      "gain": 0.91,
+      "tip": [
+        418,
+        295
+      ]
+    },
+    {
+      "id": "b_underR",
+      "name": "b_underR",
+      "root": [
+        366,
+        194
+      ],
+      "gain": 0.64,
+      "tip": [
+        448,
+        277
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+[submodule "rev2d_poc/Rev2D"]
+	path = rev2d_poc/Rev2D
+	url = https://github.com/RevStudio/Rev2D.git

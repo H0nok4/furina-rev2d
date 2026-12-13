@@ -1,0 +1,16 @@
+{
+  "layer": "back",
+  "source": "tools_split/hair_v14.py",
+  "strands": [
+    {
+      "id": "k_inner",
+      "name": "k_inner",
+      "root": [
+        378,
+        195
+      ],
+      "gain": 0,
+      "still": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.psd binary
+*.npy binary
+*.r2d.json linguist-generated=true
+**/head_turn_ops.json linguist-generated=true

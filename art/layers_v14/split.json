@@ -1,0 +1,82 @@
+{
+  "curlR": {
+    "original": 736,
+    "underlap": 205
+  },
+  "curlL": {
+    "original": 887,
+    "underlap": 186
+  },
+  "r_lowIn": {
+    "original": 1343,
+    "underlap": 595
+  },
+  "r_lowOut": {
+    "original": 836,
+    "underlap": 786
+  },
+  "r_flick": {
+    "original": 189,
+    "underlap": 160
+  },
+  "r_out": {
+    "original": 659,
+    "underlap": 549
+  },
+  "r_body": {
+    "original": 3263,
+    "underlap": 3703
+  },
+  "l_lowIn": {
+    "original": 978,
+    "underlap": 555
+  },
+  "l_side": {
+    "original": 127,
+    "underlap": 96
+  },
+  "l_lowOut": {
+    "original": 1094,
+    "underlap": 620
+  },
+  "l_lowM": {
+    "original": 933,
+    "underlap": 468
+  },
+  "l_flick": {
+    "original": 355,
+    "underlap": 303
+  },
+  "l_main": {
+    "original": 4031,
+    "underlap": 638
+  },
+  "b_underR": {
+    "original": 1181,
+    "underlap": 1407
+  },
+  "b_mid": {
+    "original": 1791,
+    "underlap": 297
+  },
+  "b_sweepR": {
+    "original": 3507,
+    "underlap": 211
+  },
+  "b_root": {
+    "original": 4189,
+    "underlap": 0
+  },
+  "back_nape": {
+    "original": 269,
+    "underlap": 9187
+  },
+  "back_k_inner": {
+    "original": 0,
+    "underlap": 17585
+  },
+  "hair_under": {
+    "original": 0,
+    "underlap": 11155
+  }
+}

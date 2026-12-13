@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Furina · RyzaChat Stage Demo</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="backdrop"></div>
+      <div id="backdrop-shade"></div>
+      <canvas id="stage"></canvas>
+
+      <header class="hud-top">
+        <div class="seg" id="mode-toggle" role="group">
+          <button data-mode="new" class="active" title="重新拆分的头发">v14</button>
+          <button data-mode="previous" title="相同表演，查看上次拆分">v13</button>
+          <button data-mode="old" title="初版动作控制器">初版</button>
+        </div>
+
+        <div class="hud-tools">
+          <div class="seg" id="lang-toggle" role="group" title="切换台词语言">
+            <button data-lang="zh">中文</button>
+            <button data-lang="ja">日本語</button>
+          </div>
+          <button id="btn-voice" class="chip" disabled aria-pressed="false" title="默认使用文本口型。语音为可选功能。">文本口型</button>
+          <button id="btn-gaze" class="chip active">视线跟随</button>
+          <button id="btn-framing" class="chip">全身</button>
+          <button id="btn-wink" class="chip accent">Wink</button>
+        </div>
+      </header>
+
+      <aside class="state-rail" id="state-rail"></aside>
+
+      <section class="dialogue-dock">
+        <div class="dialogue-card">
+          <div class="dialogue-head">
+            <span class="speaker" id="speaker">芙宁娜</span>
+            <span class="state-pill" id="state-pill">待机</span>
+          </div>
+          <p class="dialogue-text" id="dialogue-text">哼哼，既然来到我的舞台，就别移开视线哦。</p>
+          <p class="dialogue-sub" id="dialogue-sub" hidden></p>
+        </div>
+
+        <form class="composer" id="chat-form">
+          <input
+            id="chat-input"
+            type="text"
+            autocomplete="off"
+            placeholder="和芙宁娜说点什么…（如：你好 / 夸夸你 / 吃蛋糕 / 吓你一跳）"
+          />
+          <button type="submit">发送</button>
+        </form>
+      </section>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

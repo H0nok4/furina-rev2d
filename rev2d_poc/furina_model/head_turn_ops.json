@@ -1,0 +1,1788 @@
+[
+  {
+    "op": "bind_warp",
+    "warp": "warp_head",
+    "params": [
+      "AngleX",
+      "AngleY"
+    ],
+    "keys": [
+      {
+        "at": [
+          -30,
+          -30
+        ],
+        "yaw": -3.5,
+        "pitch": 2.5
+      },
+      {
+        "at": [
+          0,
+          -30
+        ],
+        "pitch": 2.5
+      },
+      {
+        "at": [
+          30,
+          -30
+        ],
+        "yaw": 3.5,
+        "pitch": 2.5
+      },
+      {
+        "at": [
+          -30,
+          0
+        ],
+        "yaw": -3.5
+      },
+      {
+        "at": [
+          0,
+          0
+        ]
+      },
+      {
+        "at": [
+          30,
+          0
+        ],
+        "yaw": 3.5
+      },
+      {
+        "at": [
+          -30,
+          30
+        ],
+        "yaw": -3.5,
+        "pitch": -2.5
+      },
+      {
+        "at": [
+          0,
+          30
+        ],
+        "pitch": -2.5
+      },
+      {
+        "at": [
+          30,
+          30
+        ],
+        "yaw": 3.5,
+        "pitch": -2.5
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_face_plane",
+    "params": [
+      "AngleX",
+      "AngleY"
+    ],
+    "keys": [
+      {
+        "at": [
+          -30,
+          -30
+        ],
+        "yaw": -9.0,
+        "pitch": 5.0
+      },
+      {
+        "at": [
+          0,
+          -30
+        ],
+        "pitch": 5.0
+      },
+      {
+        "at": [
+          30,
+          -30
+        ],
+        "yaw": 9.0,
+        "pitch": 5.0
+      },
+      {
+        "at": [
+          -30,
+          0
+        ],
+        "yaw": -9.0
+      },
+      {
+        "at": [
+          0,
+          0
+        ]
+      },
+      {
+        "at": [
+          30,
+          0
+        ],
+        "yaw": 9.0
+      },
+      {
+        "at": [
+          -30,
+          30
+        ],
+        "yaw": -9.0,
+        "pitch": -5.0
+      },
+      {
+        "at": [
+          0,
+          30
+        ],
+        "pitch": -5.0
+      },
+      {
+        "at": [
+          30,
+          30
+        ],
+        "yaw": 9.0,
+        "pitch": -5.0
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_face",
+    "params": [
+      "AngleX",
+      "AngleY"
+    ],
+    "keys": [
+      {
+        "at": [
+          -30,
+          -30
+        ],
+        "yaw": -2.8,
+        "pitch": 2.0
+      },
+      {
+        "at": [
+          0,
+          -30
+        ],
+        "pitch": 2.0
+      },
+      {
+        "at": [
+          30,
+          -30
+        ],
+        "yaw": 2.8,
+        "pitch": 2.0
+      },
+      {
+        "at": [
+          -30,
+          0
+        ],
+        "yaw": -2.8
+      },
+      {
+        "at": [
+          0,
+          0
+        ]
+      },
+      {
+        "at": [
+          30,
+          0
+        ],
+        "yaw": 2.8
+      },
+      {
+        "at": [
+          -30,
+          30
+        ],
+        "yaw": -2.8,
+        "pitch": -2.0
+      },
+      {
+        "at": [
+          0,
+          30
+        ],
+        "pitch": -2.0
+      },
+      {
+        "at": [
+          30,
+          30
+        ],
+        "yaw": 2.8,
+        "pitch": -2.0
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_torso",
+    "params": [
+      "BodyAngleX"
+    ],
+    "keys": [
+      {
+        "at": [
+          -10
+        ],
+        "yaw": -8
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          10
+        ],
+        "yaw": 8
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_torso",
+    "params": [
+      "Breath"
+    ],
+    "keys": [
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "scale": [
+          1.016,
+          1.022
+        ],
+        "pivot": [
+          378,
+          600
+        ],
+        "translate": [
+          0,
+          -2.5
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_hat",
+    "params": [
+      "AngleX"
+    ],
+    "keys": [
+      {
+        "at": [
+          -30
+        ],
+        "yaw": -4.5
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          30
+        ],
+        "yaw": 4.5
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_coat_flap_L",
+    "params": [
+      "PhysCoatFlapL"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -6,
+        "pivot": [
+          214,
+          860
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 6,
+        "pivot": [
+          214,
+          860
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_coat_flap_B",
+    "params": [
+      "PhysCoatFlapB"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -6,
+        "pivot": [
+          300,
+          991
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 6,
+        "pivot": [
+          300,
+          991
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_dangle_waist_gem",
+    "params": [
+      "PhysWaistGem"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -30,
+        "pivot": [
+          437,
+          623
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 30,
+        "pivot": [
+          437,
+          623
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_dangle_star_drop",
+    "params": [
+      "PhysStarDrop"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -30,
+        "pivot": [
+          435,
+          418
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 30,
+        "pivot": [
+          435,
+          418
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_torso_brooch_R",
+    "params": [
+      "PhysStarBrooch"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -5,
+        "pivot": [
+          438,
+          392
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 5,
+        "pivot": [
+          438,
+          392
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_torso_pin",
+    "params": [
+      "PhysLapelPin"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -5,
+        "pivot": [
+          320,
+          406
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 5,
+        "pivot": [
+          320,
+          406
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_torso_brooch",
+    "params": [
+      "PhysThroatJewel"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -8,
+        "pivot": [
+          377,
+          359
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 8,
+        "pivot": [
+          377,
+          359
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_tassel_L",
+    "params": [
+      "PhysTasselL"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -30,
+        "pivot": [
+          257,
+          695
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 30,
+        "pivot": [
+          257,
+          695
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_tassel_R",
+    "params": [
+      "PhysTasselR"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -30,
+        "pivot": [
+          296,
+          714
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 30,
+        "pivot": [
+          296,
+          714
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_dangle_garter_drop",
+    "params": [
+      "PhysGarterDrop"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -30,
+        "pivot": [
+          481,
+          757
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 30,
+        "pivot": [
+          481,
+          757
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_dangle_hat_drop_L",
+    "params": [
+      "PhysHatDropL"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -30,
+        "pivot": [
+          402,
+          88
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 30,
+        "pivot": [
+          402,
+          88
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_dangle_hat_drop_R",
+    "params": [
+      "PhysHatDropR"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -30,
+        "pivot": [
+          456,
+          106
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 30,
+        "pivot": [
+          456,
+          106
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_hat_plume",
+    "params": [
+      "PhysHatFeather"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -12,
+        "pivot": [
+          476,
+          194
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 12,
+        "pivot": [
+          476,
+          194
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_hat_flower",
+    "params": [
+      "PhysHatFlower"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -3,
+        "pivot": [
+          490,
+          186
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 3,
+        "pivot": [
+          490,
+          186
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_bow_wing_L",
+    "params": [
+      "PhysBowWingL"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -7,
+        "pivot": [
+          302,
+          556
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 7,
+        "pivot": [
+          302,
+          556
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_bow_wing_R",
+    "params": [
+      "PhysBowWingR"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -7,
+        "pivot": [
+          351,
+          552
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 7,
+        "pivot": [
+          351,
+          552
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_dangle_bow_pendant",
+    "params": [
+      "PhysBowPendant"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -30,
+        "pivot": [
+          326,
+          596
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 30,
+        "pivot": [
+          326,
+          596
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_sbow_arm_upper_L",
+    "params": [
+      "PhysShoulderBowL"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -15,
+        "pivot": [
+          263,
+          445
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 15,
+        "pivot": [
+          263,
+          445
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_sbow_arm_L_hip_upper",
+    "params": [
+      "PhysShoulderBowPoseL"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -15,
+        "pivot": [
+          248,
+          427
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 15,
+        "pivot": [
+          248,
+          427
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_sbow_arm_L_hip_mid_upper",
+    "params": [
+      "PhysShoulderBowPoseL"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -15,
+        "pivot": [
+          246,
+          429
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 15,
+        "pivot": [
+          246,
+          429
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_sbow_arm_L_chest_mid_upper",
+    "params": [
+      "PhysShoulderBowPoseL"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -15,
+        "pivot": [
+          256,
+          466
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 15,
+        "pivot": [
+          256,
+          466
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_sbow_arm_L_wipe_upper",
+    "params": [
+      "PhysShoulderBowPoseL"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -15,
+        "pivot": [
+          250,
+          384
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 15,
+        "pivot": [
+          250,
+          384
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_sbow_arm_upper_R",
+    "params": [
+      "PhysShoulderBowR"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -15,
+        "pivot": [
+          492,
+          445
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 15,
+        "pivot": [
+          492,
+          445
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_sbow_arm_R_present_open",
+    "params": [
+      "PhysShoulderBowPoseR"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -15,
+        "pivot": [
+          496,
+          435
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 15,
+        "pivot": [
+          496,
+          435
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_sbow_arm_R_present_point",
+    "params": [
+      "PhysShoulderBowPoseR"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -15,
+        "pivot": [
+          496,
+          433
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 15,
+        "pivot": [
+          496,
+          433
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_sbow_arm_R_open_mid",
+    "params": [
+      "PhysShoulderBowPoseR"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -15,
+        "pivot": [
+          508,
+          469
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 15,
+        "pivot": [
+          508,
+          469
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_sbow_arm_R_point_mid",
+    "params": [
+      "PhysShoulderBowPoseR"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "rotate": -15,
+        "pivot": [
+          505,
+          475
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "rotate": 15,
+        "pivot": [
+          505,
+          475
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_torso_chain",
+    "params": [
+      "PhysChain"
+    ],
+    "keys": [
+      {
+        "at": [
+          -1
+        ],
+        "offsets": {
+          "3": [
+            -4,
+            -0.4
+          ],
+          "4": [
+            -4,
+            -0.4
+          ],
+          "5": [
+            -4,
+            -0.4
+          ],
+          "6": [
+            -4,
+            -0.4
+          ],
+          "7": [
+            -4,
+            -0.4
+          ],
+          "8": [
+            -4,
+            -0.4
+          ]
+        }
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "offsets": {
+          "3": [
+            4,
+            -0.4
+          ],
+          "4": [
+            4,
+            -0.4
+          ],
+          "5": [
+            4,
+            -0.4
+          ],
+          "6": [
+            4,
+            -0.4
+          ],
+          "7": [
+            4,
+            -0.4
+          ],
+          "8": [
+            4,
+            -0.4
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_arm_L_hip_fore",
+    "params": [
+      "PoseLBend"
+    ],
+    "keys": [
+      {
+        "at": [
+          -12
+        ],
+        "rotate": -12,
+        "pivot": [
+          205,
+          502
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          12
+        ],
+        "rotate": 12,
+        "pivot": [
+          205,
+          502
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_arm_L_hip_hand",
+    "params": [
+      "PoseLWrist"
+    ],
+    "keys": [
+      {
+        "at": [
+          -18
+        ],
+        "rotate": -18,
+        "pivot": [
+          252,
+          598
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          18
+        ],
+        "rotate": 18,
+        "pivot": [
+          252,
+          598
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_arm_L_hip_mid_fore",
+    "params": [
+      "PoseLBend"
+    ],
+    "keys": [
+      {
+        "at": [
+          -12
+        ],
+        "rotate": -12,
+        "pivot": [
+          172,
+          532
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          12
+        ],
+        "rotate": 12,
+        "pivot": [
+          172,
+          532
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_arm_L_chest_fore",
+    "params": [
+      "PoseLBend"
+    ],
+    "keys": [
+      {
+        "at": [
+          -12
+        ],
+        "rotate": -12,
+        "pivot": [
+          214,
+          536
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          12
+        ],
+        "rotate": 12,
+        "pivot": [
+          214,
+          536
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_arm_L_chest_hand",
+    "params": [
+      "PoseLWrist"
+    ],
+    "keys": [
+      {
+        "at": [
+          -18
+        ],
+        "rotate": -18,
+        "pivot": [
+          302,
+          432
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          18
+        ],
+        "rotate": 18,
+        "pivot": [
+          302,
+          432
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_arm_L_chest_mid_fore",
+    "params": [
+      "PoseLBend"
+    ],
+    "keys": [
+      {
+        "at": [
+          -12
+        ],
+        "rotate": -12,
+        "pivot": [
+          222,
+          578
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          12
+        ],
+        "rotate": 12,
+        "pivot": [
+          222,
+          578
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_arm_L_wipe_fore",
+    "params": [
+      "PoseLBend"
+    ],
+    "keys": [
+      {
+        "at": [
+          -12
+        ],
+        "rotate": -12,
+        "pivot": [
+          198,
+          404
+        ]
+      },
+      {
+        "at": [
+          0
+        ]
+      },
+      {
+        "at": [
+          12
+        ],
+        "rotate": 12,
+        "pivot": [
+          198,
+          404
+        ]
+      }
+    ]
+  },
+  {
+    "op": "follow",
+    "warp": "warp_hat",
+    "follow": "warp_head",
+    "at": [
+      425,
+      175
+    ]
+  },
+  {
+    "op": "follow",
+    "warp": "warp_ear_L",
+    "follow": "warp_face_plane",
+    "at": [
+      330,
+      285
+    ]
+  },
+  {
+    "op": "follow",
+    "warp": "warp_ear_R",
+    "follow": "warp_face_plane",
+    "at": [
+      425,
+      285
+    ]
+  },
+  {
+    "op": "follow",
+    "warp": "warp_hat_ribbon",
+    "follow": "warp_head",
+    "at": [
+      485,
+      234
+    ]
+  },
+  {
+    "op": "follow",
+    "bone": "bone_ahoge",
+    "follow": "warp_head",
+    "at": [
+      351,
+      157
+    ]
+  },
+  {
+    "op": "follow",
+    "bone": "bone_waist_bow",
+    "follow": "warp_torso",
+    "at": [
+      345,
+      558
+    ],
+    "scale": true
+  },
+  {
+    "op": "follow",
+    "bone": "bone_arm_upper_L",
+    "follow": "warp_torso",
+    "at": [
+      294,
+      392
+    ]
+  },
+  {
+    "op": "follow",
+    "bone": "bone_arm_pose_L",
+    "follow": "warp_torso",
+    "at": [
+      294,
+      392
+    ]
+  },
+  {
+    "op": "follow",
+    "bone": "bone_arm_upper_R",
+    "follow": "warp_torso",
+    "at": [
+      462,
+      392
+    ]
+  },
+  {
+    "op": "follow",
+    "bone": "bone_arm_pose_R",
+    "follow": "warp_torso",
+    "at": [
+      462,
+      392
+    ]
+  },
+  {
+    "op": "follow",
+    "warp": "warp_arm_pose_L",
+    "follow": "warp_torso",
+    "at": [
+      294,
+      392
+    ]
+  },
+  {
+    "op": "follow",
+    "warp": "warp_arm_pose_R",
+    "follow": "warp_torso",
+    "at": [
+      462,
+      392
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_fx_tears",
+    "params": [
+      "FX_Tears"
+    ],
+    "keys": [
+      {
+        "at": [
+          0
+        ],
+        "scale": [
+          1,
+          0.12
+        ],
+        "pivot": [
+          378.0,
+          280
+        ]
+      },
+      {
+        "at": [
+          0.15
+        ],
+        "scale": [
+          1,
+          0.25
+        ],
+        "pivot": [
+          378.0,
+          280
+        ]
+      },
+      {
+        "at": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_fx_sweat",
+    "params": [
+      "FX_Sweat"
+    ],
+    "keys": [
+      {
+        "at": [
+          0
+        ],
+        "translate": [
+          0,
+          -4
+        ]
+      },
+      {
+        "at": [
+          1
+        ],
+        "translate": [
+          0,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_fx_anger",
+    "params": [
+      "FX_Anger"
+    ],
+    "keys": [
+      {
+        "at": [
+          0
+        ],
+        "scale": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          435.0,
+          213.0
+        ]
+      },
+      {
+        "at": [
+          0.25
+        ],
+        "scale": [
+          1.3,
+          1.3
+        ],
+        "pivot": [
+          435.0,
+          213.0
+        ]
+      },
+      {
+        "at": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "op": "bind_warp",
+    "warp": "warp_fx_gloom",
+    "params": [
+      "FX_Gloom"
+    ],
+    "keys": [
+      {
+        "at": [
+          0
+        ],
+        "scale": [
+          1,
+          0.25
+        ],
+        "pivot": [
+          379.5,
+          209
+        ]
+      },
+      {
+        "at": [
+          1
+        ]
+      }
+    ]
+  }
+]
